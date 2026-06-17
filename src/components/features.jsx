@@ -1,7 +1,7 @@
 import { Container, Grid, Title, Text, Button } from "@mantine/core";
 import meetingImg from "../assets/meeting2.jpg";
 import roomImg from "../assets/rooms.jpg";
-import screenshare from  "../assets/screenshare.jpg";
+import sharescreen from  "../assets/sharescreen.jpg";
 
 export default function WhyQuickMeet() {
   return (
@@ -14,7 +14,7 @@ export default function WhyQuickMeet() {
             Features 
           </h2>
 
-          <p className="text-xl text-slate-500 mt-1">
+          <p className="text-xl text-slate-500 mt-2">
             Everything you need for modern collaboration.
           </p>
         </div>
@@ -46,7 +46,7 @@ export default function WhyQuickMeet() {
 
           <Grid.Col span={{ base: 12, md: 6 }}>
             <img
-              src={screenshare}
+              src={sharescreen}
               alt="AI Notes"
               className="
                 w-full
